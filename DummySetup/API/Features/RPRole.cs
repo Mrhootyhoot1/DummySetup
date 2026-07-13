@@ -10,6 +10,7 @@ using CommandSystem;
 using Exiled.API.Enums;
 using Exiled.API.Features;
 using Exiled.CustomItems.API.Features;
+using Exiled.Events.EventArgs.Player;
 using PlayerRoles;
 using RemoteAdmin;
 using Player = Exiled.API.Features.Player;
@@ -119,7 +120,10 @@ namespace DummySetup.API.Features
 				{"%PLAYERIP%", player.IPAddress},
 				{"%ROLENAME%", RoleName},
 				{"%CATEGORY%", Category},
+				{"%PLAYERDISPLAYNAMEUNDERSCORE%", player.DisplayNickname.Replace(" ", "_")},
+				{"%PLAYERNAMEUNDERSCORE%", player.Nickname.Replace(" ", "_")}
 			};
+			
 
 			foreach (var replace in replaceWith)
 			{

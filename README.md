@@ -14,7 +14,9 @@ The following will be replaced with certain values determined at runtime when pu
 
 %PLAYERID% - The id of the player.\
 %PLAYERDISPLAYNAME% - The display nickname of the player.\
+%PLAYERDISPLAYNAMEUNDERSCORE% - The player's display nickname with spaces replaced with underscores. \
 %PLAYERNAME% - The name of the player. This is independent from any nickname set in SL.\
+%PLAYERNAMEUNDERSCORE% - The player's name with spaces replaced with underscores. \
 %PLAYERUSERID% - The steam64 id of the player.\
 %PLAYERIP% - The IP Address of the player.\
 %ROLENAME% - The name of the role that the player is being set to.\

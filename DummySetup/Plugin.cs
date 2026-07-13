@@ -19,7 +19,7 @@ namespace DummySetup
 	{
 		public override string Name { get; } = "DummySetup";
 		public override string Prefix { get; } = "DS";
-		public override Version Version { get; } = new Version(2026, 6, 22);
+		public override Version Version { get; } = new Version(2026, 7, 13);
 		public override string Author { get; } = "Mrhootyhoot1";
 		
 		internal static Plugin Instance { get; private set; }
