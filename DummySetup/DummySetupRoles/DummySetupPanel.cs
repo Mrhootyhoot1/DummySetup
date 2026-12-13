@@ -24,7 +24,7 @@ namespace DummySetup.DummySetupRoles
 			AllRoles = new Deserializer().Deserialize<List<RPRole>>(File.ReadAllText(Path.Combine(Plugin.Instance.Config.ConfigDir,
 				Plugin.Instance.Config.ConfigFileName)));
 		}
-		
+
 		internal void CreateRoles()
 		{
 			DeserializeRoles();
@@ -32,9 +32,9 @@ namespace DummySetup.DummySetupRoles
 			MethodInfo registerProvider = typeof(Provider).GetMethod(
 				"RegisterProviders",
 				BindingFlags.NonPublic | BindingFlags.Static,
-				null, 
-				new Type[] { typeof(Provider) }, 
-				null 
+				null,
+				new Type[] { typeof(Provider) },
+				null
 			);
 
 			if (registerProvider == null)
@@ -42,7 +42,7 @@ namespace DummySetup.DummySetupRoles
 				throw new MissingMethodException(
 					"Could not find method RegisterProviders. Are you missing the CustomRAMenu dependency?");
 			}
-        
+
 			foreach (var role in AllRoles)
 			{
 				if (!_categories.ContainsKey(role.Category))

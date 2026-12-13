@@ -10,6 +10,7 @@ using DummySetup.API.Features;
 using DummySetup.DummySetupRoles;
 using Exiled.API.Enums;
 using Exiled.API.Features;
+using InventorySystem.Items;
 using PlayerRoles;
 using YamlDotNet.Serialization;
 
@@ -21,7 +22,7 @@ namespace DummySetup
 		public override string Prefix { get; } = "DS";
 		public override Version Version { get; } = new Version(2026, 7, 13);
 		public override string Author { get; } = "Mrhootyhoot1";
-		
+
 		internal static Plugin Instance { get; private set; }
 
 		public override void OnEnabled()
@@ -40,7 +41,7 @@ namespace DummySetup
 					RoleName = "ExampleRole",
 					Category = "Example",
 					RoleType = RoleTypeId.Tutorial,
-					LoadOut = new List<ItemType>() 
+					LoadOut = new List<ItemType>()
 					{
 						ItemType.Coin,
 						ItemType.Adrenaline,
@@ -53,7 +54,7 @@ namespace DummySetup
 							Count = 15
 						}
 					},
-					Buffs = new List<RPEffect> () { 
+					Buffs = new List<RPEffect> () {
 						new RPEffect
 						{
 							Duration = 500,
@@ -79,7 +80,7 @@ namespace DummySetup
 		public override void OnDisabled()
 		{
 			Instance = null;
-			base.OnDisabled();	
+			base.OnDisabled();
 		}
 	}
 }

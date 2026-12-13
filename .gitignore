@@ -53,3 +53,8 @@ CodeCoverage/
 TestResult.xml
 nunit-*.xml
 DummySetup.sln.DotSettings.user
+.idea/.idea.DummySetup/.idea/discord.xml
+.idea/.idea.DummySetup/.idea/indexLayout.xml
+.idea/.idea.DummySetup/.idea/vcs.xml
+*.dll
+/packages

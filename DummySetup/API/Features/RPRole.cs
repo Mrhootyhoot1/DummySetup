@@ -10,7 +10,7 @@ using CommandSystem;
 using Exiled.API.Enums;
 using Exiled.API.Features;
 using Exiled.CustomItems.API.Features;
-using Exiled.Events.EventArgs.Player;
+using InventorySystem.Items;
 using PlayerRoles;
 using RemoteAdmin;
 using Player = Exiled.API.Features.Player;
@@ -34,9 +34,9 @@ namespace DummySetup.API.Features
 		public void Apply(Player player)
 		{
 			player.RoleManager.ServerSetRole(RoleType, RoleChangeReason.None, RoleSpawnFlags.None);
-			
+
 			player.ClearInventory();
-			
+
 			foreach (var item in LoadOut.Where(i => i != ItemType.None))
 			{
 				if (player.Items.Count >= 8)
@@ -68,12 +68,12 @@ namespace DummySetup.API.Features
 			{
 				player.AddAmmo(ammo.AmmoType, ammo.Count);
 			}
-			
+
 			foreach (var effect in Buffs)
 			{
 				effect.Apply(player);
 			}
-			
+
 			player.MaxHealth = Maxhealth;
 			player.Health = Maxhealth;
 
@@ -123,7 +123,7 @@ namespace DummySetup.API.Features
 				{"%PLAYERDISPLAYNAMEUNDERSCORE%", player.DisplayNickname.Replace(" ", "_")},
 				{"%PLAYERNAMEUNDERSCORE%", player.Nickname.Replace(" ", "_")}
 			};
-			
+
 
 			foreach (var replace in replaceWith)
 			{

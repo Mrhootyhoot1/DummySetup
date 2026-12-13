@@ -26,7 +26,7 @@ namespace DummySetup.DummySetupRoles
 			this.CategoryName = categoryName;
 			this._roles = roles;
 		}
-		
+
 		public override List<DummyAction> AddAction(ReferenceHub hub)
 		{
 			List<DummyAction> dummyAction = new List<DummyAction>();
@@ -39,7 +39,7 @@ namespace DummySetup.DummySetupRoles
 			}
 			return dummyAction;
 		}
-		
+
 		public override bool IsDirty { get; } = true;
 	}
 }
